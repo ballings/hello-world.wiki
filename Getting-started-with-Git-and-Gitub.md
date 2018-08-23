@@ -4,7 +4,7 @@
 
 [Git handbook](https://guides.github.com/introduction/git-handbook/)
 
-Hello world - example of the workflow using Git:
+### Hello world - example of the workflow using Git:
 
 First, make the repo on GitHub, and call it hello-world, and make sure to have a README.md file.
 Then in your terminal:
