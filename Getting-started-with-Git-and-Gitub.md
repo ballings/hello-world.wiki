@@ -20,8 +20,15 @@ cd documents
 # download the repository from GitHub.com to your machine. Don't forget to change the URL to your account.
 git clone https://github.com/ballings/hello-world.git
 
+# the git clone command has done two things:
+# 1 created a folder, called hello-world and downloaded all the documents
+# 2 stored the url that we gave to git clone and labeled that url as 'origin'
+
 # change into the `repo` directory
 cd repo
+
+# check the url assigned to the alias/label 'origin'
+git remote --verbose
 
 # create a new branch, called my-feature, to store any new changes
 git branch my-feature
