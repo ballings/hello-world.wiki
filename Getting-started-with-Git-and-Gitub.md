@@ -51,7 +51,7 @@ git commit -m "my snapshot of the feature I am working on"
 # see what is happening
 git status
 
-# push changes to github
+# push changes in my-feature to github
 git push https://github.com/ballings/hello-world.git my-feature
 
 # a shorter and way of doing this push to github is
@@ -65,7 +65,35 @@ git remote --verbose
 
 ```
 
+Next you run off doing some groceries and want to start working again. In the meantime one of your collaboraters have worked on the README.md in the my-feature branch and you want to make sure you first you get the most recent version. This is what you would do in terminal:
 
+```
+# fetch all branches of the origin
+git fetch origin
+
+# see all the branches
+git branch --all
+
+# see the differences between the fetched branch and our local copy
+git diff origin/my-feature my-feature
+
+# of all the branches that we just fetched, merge the branch that we are interested in with our local copy of that branch
+git merge origin/my-feature my-feature
+
+#see the commit messages:
+git log -oneline master
+
+```
+You can then checkout 'my-feature' and start making edits. Suppose you are then ready to push to GitHub (i.e., origin) and and suppose your collaborator was working on the same file at the same time and has pushed in the meantime. You will then get a message saying you cannot push. In that case, fetch and merge again and then push. 
+
+Note: instead of `git fetch` and then `git merge`, you can use the shortcut `git pull`. You may then have to set upstream information. More information: [What does '--set-upstream' do?](https://stackoverflow.com/questions/18031946/what-does-set-upstream-do) and [Why do I need to do `--set-upstream` all the time?](https://stackoverflow.com/questions/6089294/why-do-i-need-to-do-set-upstream-all-the-time). Don't be bother with this is you are fine with sticking to the `git fetch` and `git merge` combo as provided above. In general there are many shortcuts, but unless you are an experienced git user I recommend to steer away from them.
 
 
 ### Extra things to do when you are cloning a private, as opposed to public repo
+
+
+
+Tips:
+* always fetch before you work, every morning
+* fetch before you push
+* fetch often
