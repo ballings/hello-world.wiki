@@ -38,7 +38,7 @@ git add README.md
 git commit -m "my snapshot of the feature I am working on"
 
 # push changes to github
-git push --set-upstream git@github.com:ballings/hello-world.git my-feature
+git push https://github.com/ballings/hello-world.git my-feature
 
 # a shorter and way of doing this push to github is
 git push --set-upstream origin my-feature
