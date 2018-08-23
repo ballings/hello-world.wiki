@@ -20,8 +20,8 @@ cd documents
 # download the repository from GitHub.com to your machine. Don't forget to change the URL to your account.
 git clone https://github.com/ballings/hello-world.git
 
-# change into the `repo` directory
-cd repo
+# change into the `hello-world` directory
+cd hello-world
 
 # create a new branch, called my-feature, to store any new changes
 git branch my-feature
