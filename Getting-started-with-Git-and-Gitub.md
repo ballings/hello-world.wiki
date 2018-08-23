@@ -41,7 +41,7 @@ git commit -m "my snapshot of the feature I am working on"
 git push https://github.com/ballings/hello-world.git my-feature
 
 # a shorter and way of doing this push to github is
-git push --set-upstream origin my-feature
+git push origin my-feature
 
 # We can do that because the git clone command has done two things:
 # 1 created a folder, called hello-world and downloaded all the documents
