@@ -11,7 +11,8 @@
 [Git handbook](https://guides.github.com/introduction/git-handbook/)
 
 Before starting this part, make sure your made a repo on GitHub, called hello-world, and make sure to have a README.md file.
-Then in your terminal:
+
+First time getting all the documents from GitHub (cloning):
 
 ```
 # go to the folder on your computer where you want to store the repo (e.g., document folder)
@@ -19,7 +20,11 @@ cd documents
 
 # download the repository from GitHub.com to your machine. Don't forget to change the URL to your account.
 git clone https://github.com/ballings/hello-world.git
+```
 
+To create a new branch, make changes and push them to GitHub, go to your terminal and do the following:
+
+```
 # change into the `hello-world` directory
 cd hello-world
 
