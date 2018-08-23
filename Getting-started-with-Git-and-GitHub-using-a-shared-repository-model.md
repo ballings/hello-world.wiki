@@ -95,6 +95,7 @@ Note: instead of `git fetch` and then `git merge`, you can use the shortcut `git
 WORK IN PROGRESS
 https://help.github.com/articles/about-pull-requests/
 https://git-scm.com/docs/git-request-pull
+https://gist.github.com/seshness/3943237
 
 ### Extra things to do when you are cloning a private, as opposed to public repo
 
