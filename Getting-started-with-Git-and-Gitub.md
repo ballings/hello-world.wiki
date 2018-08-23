@@ -6,9 +6,9 @@
 
 [Hello world - example of the workflow using point and click on GitHub](https://guides.github.com/activities/hello-world/)
 
-[Git handbook](https://guides.github.com/introduction/git-handbook/)
-
 ### Hello world - example of the workflow using Git:
+
+[Git handbook](https://guides.github.com/introduction/git-handbook/)
 
 Before starting this part, make sure your made a repo on GitHub, called hello-world, and make sure to have a README.md file.
 Then in your terminal:
