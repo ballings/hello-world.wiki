@@ -14,6 +14,9 @@ Before starting this part, make sure your made a repo on GitHub, called hello-wo
 Then in your terminal:
 
 ```
+# go to the folder on your computer where you want to store the repo (e.g., document folder)
+cd documents
+
 # download the repository from GitHub.com to your machine. Don't forget to change the URL to your account.
 git clone https://github.com/ballings/hello-world.git
 
