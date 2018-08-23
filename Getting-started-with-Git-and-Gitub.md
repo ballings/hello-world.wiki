@@ -65,7 +65,7 @@ git remote --verbose
 
 ```
 
-Next you run off doing some groceries and want to start working again. In the meantime one of your collaboraters have worked on the README.md in the my-feature branch and you want to make sure you first you get the most recent version. This is what you would do in terminal:
+Next you run off doing some groceries and want to start working again. In the meantime one of your collaboraters has worked on the README.md in the my-feature branch and you want to make sure you first you get the most recent version. This is what you would do in terminal:
 
 ```
 # fetch all branches of the origin
