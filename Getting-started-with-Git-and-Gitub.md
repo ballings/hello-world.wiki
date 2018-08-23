@@ -1,3 +1,7 @@
+### Installing and setting up Git
+
+### Creating a repo on GitHub and high-level overview of the workflow
+
 [Excellent overview of the workflow](https://guides.github.com/introduction/flow/)
 
 [Hello world - example of the workflow using point and click on GitHub](https://guides.github.com/activities/hello-world/)
@@ -6,7 +10,7 @@
 
 ### Hello world - example of the workflow using Git:
 
-First, make the repo on GitHub, and call it hello-world, and make sure to have a README.md file.
+Before starting this part, make sure your made a repo on GitHub, called hello-world, and make sure to have a README.md file.
 Then in your terminal:
 
 ```
@@ -33,3 +37,5 @@ git commit -m "my snapshot of the feature I am working on"
 # push changes to github
 git push --set-upstream origin my-feature
 ```
+
+### Extra things to do when you are cloning a private, as opposed to public repo
