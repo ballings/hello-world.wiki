@@ -6,30 +6,30 @@
 
 Hello world - example of the workflow using Git:
 
-First, make the repo on GitHub, and call it hello-world, and make sure to have a readme
+First, make the repo on GitHub, and call it hello-world, and make sure to have a README.md file.
 Then in your terminal:
 
 ```
-# download a repository on GitHub.com to our machine
-git clone https://github.com/me/repo.git
+# download the repository from GitHub.com to your machine. Don't forget to change the URL to your account.
+git clone https://github.com/ballings/hello-world.git
 
 # change into the `repo` directory
 cd repo
 
-# create a new branch to store any new changes
-git branch my-branch
+# create a new branch, called my-feature, to store any new changes
+git branch my-feature
 
 # switch to that branch (line of development)
-git checkout my-branch
+git checkout my-feature
 
-# make changes, for example, edit `file1.md` and `file2.md` using the text editor
+# make changes, for example, edit `README.md` using the text editor
 
 # stage the changed files
-git add file1.md file2.md
+git add README.md 
 
 # take a snapshot of the staging area (anything that's been added)
-git commit -m "my snapshot"
+git commit -m "my snapshot of the feature I am working on"
 
 # push changes to github
-git push --set-upstream origin my-branch
+git push --set-upstream origin my-feature
 ```
