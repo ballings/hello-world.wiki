@@ -93,6 +93,7 @@ Note: instead of `git fetch` and then `git merge`, you can use the shortcut `git
 ### Pull requests
 
 WORK IN PROGRESS
+https://help.github.com/articles/about-pull-requests/
 
 ### Extra things to do when you are cloning a private, as opposed to public repo
 
