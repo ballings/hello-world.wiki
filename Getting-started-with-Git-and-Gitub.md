@@ -2,7 +2,9 @@
 
 [Hello world - example of the workflow using point and click on GitHub](https://guides.github.com/activities/hello-world/)
 
-[Hello world - example of the workflow using Git](https://guides.github.com/introduction/git-handbook/)
+[Git handbook](https://guides.github.com/introduction/git-handbook/)
+
+Hello world - example of the workflow using Git:
 
 
 
