@@ -6,7 +6,7 @@
 
 Hello world - example of the workflow using Git:
 
-First, make the repo on GitHub, and call it hello-world.
+First, make the repo on GitHub, and call it hello-world, and make sure to have a readme
 Then in your terminal:
 
 ```
