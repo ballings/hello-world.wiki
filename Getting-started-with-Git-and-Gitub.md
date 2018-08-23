@@ -36,11 +36,20 @@ git checkout my-feature
 
 # make changes, for example, edit `README.md` using the text editor
 
+# see what is happening
+git status
+
 # stage the changed files
 git add README.md 
 
+# see what is happening
+git status
+
 # take a snapshot of the staging area (anything that's been added)
 git commit -m "my snapshot of the feature I am working on"
+
+# see what is happening
+git status
 
 # push changes to github
 git push https://github.com/ballings/hello-world.git my-feature
