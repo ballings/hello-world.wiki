@@ -97,12 +97,9 @@ https://help.github.com/articles/about-pull-requests/
 https://git-scm.com/docs/git-request-pull
 https://gist.github.com/seshness/3943237
 
-### Extra things to do when you are cloning a private, as opposed to public repo
-
-WORK IN PROGRESS
 
 
-Tips:
+### Tips:
 * always fetch before you work, every morning
 * fetch before you push
 * fetch often
