@@ -121,7 +121,7 @@ git log --oneline my-feature
 ```
 You can then checkout 'my-feature' and start making edits. Suppose you are then ready to push to GitHub (i.e., origin) and and suppose your collaborator was working on the same file at the same time and has pushed in the meantime. You will then get a message saying you cannot push. In that case, fetch and merge again and then push. 
 
-Note: instead of `git fetch` and then `git merge`, you can use the shortcut `git pull`. You may then have to set upstream information. More information: [What does '--set-upstream' do?](https://stackoverflow.com/questions/18031946/what-does-set-upstream-do) and [Why do I need to do `--set-upstream` all the time?](https://stackoverflow.com/questions/6089294/why-do-i-need-to-do-set-upstream-all-the-time). Don't be bother with this is you are fine with sticking to the `git fetch` and `git merge` combo as provided above. In general there are many shortcuts, but unless you are an experienced git user I recommend to steer away from them.
+Note: instead of `git fetch` and then `git merge`, you can use the shortcut `git pull`. You may then have to set upstream information. More information: [What does '--set-upstream' do?](https://stackoverflow.com/questions/18031946/what-does-set-upstream-do) and [Why do I need to do `--set-upstream` all the time?](https://stackoverflow.com/questions/6089294/why-do-i-need-to-do-set-upstream-all-the-time). Don't be bothered with this is you are fine with sticking to the `git fetch` and `git merge` combo as provided above. In general there are many shortcuts, but unless you are an experienced git user I recommend to steer away from them.
 
 ### Pull requests
 
