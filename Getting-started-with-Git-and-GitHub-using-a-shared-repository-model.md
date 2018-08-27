@@ -116,7 +116,7 @@ git diff my-feature origin/my-feature
 git merge origin/my-feature my-feature
 
 #see the commit messages:
-git log -oneline master
+git log --oneline my-feature
 
 ```
 You can then checkout 'my-feature' and start making edits. Suppose you are then ready to push to GitHub (i.e., origin) and and suppose your collaborator was working on the same file at the same time and has pushed in the meantime. You will then get a message saying you cannot push. In that case, fetch and merge again and then push. 
