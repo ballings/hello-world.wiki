@@ -7,6 +7,17 @@
 Download Git:
 [https://git-scm.com/download/](https://git-scm.com/download/)
 
+Configure your Git installation:
+
+```
+#display hidden .gitconfig file in your home directory:
+cd ~
+cat .gitconfig
+
+#Add information about yourself (your GitHub username and email):
+git config --global user.name 'Firstname Lastname'
+git config --global user.email 'you@you.com'
+```
 
 ### Creating a repo on GitHub and high-level overview of the workflow
 
