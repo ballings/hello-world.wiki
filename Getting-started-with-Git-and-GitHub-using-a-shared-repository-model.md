@@ -161,18 +161,38 @@ Everything is explained here: [https://guides.github.com/activities/hello-world/
 * Step 5. Give your pull request a title and write a brief description of your changes.
 * Step 6. When you’re done with your message, click **Create pull request**
 * Step 7: Wait for team members to review and comment. 
-* Step 8: Once everyone agrees that it's time to merge, click the green **Merge pull request** button to merge the changes into master
+* Step 8: Once everyone agrees that it's time to merge, click the green **Merge pull request** button to merge the changes into master. If this button is red, and says something like *This pull request cannot be automatically merged.*, which means that this pull request was updated in the meantime. See below for what to do in this situation.
 * Step 9: Click **Confirm merge**
 * Step 10: Go ahead and delete the ``my-feature`` branch on GitHub, since its changes have been incorporated, with the **Delete branch** button in the purple box.
 * Step 11: Next delete the branch locally using ``git branch -d my-feature`` or ``git branch --delete my-feature``
 
+In step 8, you might have gotten *This pull request cannot be automatically merged.*. It means that this pull request was updated in the meantime. You can fix this by merging the origin's master branch into the feature branch. Take the following steps:
 
+```
+#fetch
+git fetch origin
 
-WORK IN PROGRESS
-https://help.github.com/articles/about-pull-requests/
-https://git-scm.com/docs/git-request-pull
-https://gist.github.com/seshness/3943237
+# make sure you are on my-feature
+git checkout my-feature
 
+# merge
+git merge origin/master
+
+# You'll see something like this:
+# Auto-merging README.md
+# CONFLICT (content): Merge conflict in README.md
+
+# Then fix the file manually in your editor
+
+# Commit
+git commit -m "explain what you fixed"
+
+# Push
+git push origin my-feature
+
+#Then get your review to look at it again
+
+```
 
 
 ### Tips:
