@@ -1,6 +1,7 @@
 ### GitHub:
 
 Create a free user account on GitHub
+[https://github.com/](https://github.com/)
 
 ### Installing and setting up Git
 
