@@ -164,8 +164,9 @@ Everything is explained here: [https://guides.github.com/activities/hello-world/
 * Step 8: Once everyone agrees that it's time to merge, click the green **Merge pull request** button to merge the changes into master
 * Step 9: Click **Confirm merge**
 * Step 10: Go ahead and delete the ``my-feature`` branch on GitHub, since its changes have been incorporated, with the **Delete branch** button in the purple box.
+* Step 11: Next delete the branch locally using ``git branch -d my-feature`` or ``git branch --delete my-feature``
 
-At this point, you would go to your terminal and ``fetch`` and ``merge``; your local ``my-feature`` branch will be deleted.
+
 
 WORK IN PROGRESS
 https://help.github.com/articles/about-pull-requests/
