@@ -125,6 +125,8 @@ Note: instead of `git fetch` and then `git merge`, you can use the shortcut `git
 
 ### Pull requests
 
+The next step is to create a pull request (request to review your code and merge it in the master on GitHub), and once it is accepted you can delete your ``my-feature`` branch. 
+
 WORK IN PROGRESS
 https://help.github.com/articles/about-pull-requests/
 https://git-scm.com/docs/git-request-pull
