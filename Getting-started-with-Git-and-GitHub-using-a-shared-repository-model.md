@@ -1,6 +1,8 @@
 ### Installing and setting up Git
 
-WORK IN PROGRESS
+Download Git:
+[https://git-scm.com/download/](https://git-scm.com/download/)
+
 
 ### Creating a repo on GitHub and high-level overview of the workflow
 
