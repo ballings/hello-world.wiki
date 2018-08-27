@@ -22,7 +22,7 @@ cd ~
 cat .gitconfig
 
 # add your GitHub user and email
-git config --global user.name 'Firtname Lastname'
+git config --global user.name 'Firstname Lastname'
 git config --global user.email 'you@you.com'
 
 # add color:
