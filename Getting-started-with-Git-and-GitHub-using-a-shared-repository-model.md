@@ -151,9 +151,21 @@ Now that your changes have been discussed and you have verified that they do not
 Once merged, Pull Requests preserve a record of the historical changes to your code. Because they're searchable, they let anyone go back in time to understand why and how a decision was made.
 
 Let's now create a pull request:
-First, on GitHub change your repository to my-feature:
 
-![https://github.com/ballings/hello-world/blob/master/Screenshot%202018-08-27%2009.17.25.png](https://github.com/ballings/hello-world/blob/master/Screenshot%202018-08-27%2009.17.25.png)
+Everything is explained here: [https://guides.github.com/activities/hello-world/#pr](https://guides.github.com/activities/hello-world/#pr). I will summarize the steps here:
+
+* Step 1. Go to the **Pull requests** tab
+* Step 2. In **Example Comparisons** select the ``my-feature`` branch you made to compare with master
+* Step 3. Look over your changes in the diffs on the Compare page, make sure they’re what you want to submit.
+* Step 4. When you’re satisfied that these are the changes you want to submit, click the big green *Create Pull Request* button.
+* Step 5. Give your pull request a title and write a brief description of your changes.
+* Step 6. When you’re done with your message, click *Create pull request*
+* Step 7: Wait for team members to review and comment. 
+* Step 8: Once everyone agrees that it's time to merge, click the green *Merge pull request* button to merge the changes into master
+* Step 9: Click *Confirm merge*
+* Step 10: Go ahead and delete the ``my-feature`` branch on GitHub, since its changes have been incorporated, with the *Delete branch* button in the purple box.
+
+
 
 WORK IN PROGRESS
 https://help.github.com/articles/about-pull-requests/
