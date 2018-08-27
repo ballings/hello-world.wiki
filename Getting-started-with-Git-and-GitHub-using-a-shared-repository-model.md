@@ -30,11 +30,6 @@ cat .gitconfig
 
 ```
 
-See your repo config file (after creating it):
-```
-cat /Users/mballin2/documents/hello-world/.git/config
-```
-
 ### Creating a repo on GitHub and high-level overview of the workflow
 
 When cloning a repository - be careful. **Never commit to master directly.** When you want to work on something, make a new branch for your feature (called a topic branch). Once you've implemented your thing, commit it to that local branch. Then, push that branch to the GitHub remote and make a pull request.
@@ -59,6 +54,11 @@ cd documents
 
 # download the repository from GitHub.com to your machine. Don't forget to change the URL to your account.
 git clone https://github.com/ballings/hello-world.git
+```
+
+See your repo config file (after creating it):
+```
+cat /Users/mballin2/documents/hello-world/.git/config
 ```
 
 To create a new branch, make changes and push them to GitHub, go to your terminal and do the following:
