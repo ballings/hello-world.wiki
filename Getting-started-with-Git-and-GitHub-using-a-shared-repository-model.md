@@ -123,10 +123,17 @@ You can then checkout 'my-feature' and start making edits. Suppose you are then 
 
 Note: instead of `git fetch` and then `git merge`, you can use the shortcut `git pull`. You may then have to set upstream information. More information: [What does '--set-upstream' do?](https://stackoverflow.com/questions/18031946/what-does-set-upstream-do) and [Why do I need to do `--set-upstream` all the time?](https://stackoverflow.com/questions/6089294/why-do-i-need-to-do-set-upstream-all-the-time). Don't be bothered with this is you are fine with sticking to the `git fetch` and `git merge` combo as provided above. In general there are many shortcuts, but unless you are an experienced git user I recommend to steer away from them.
 
-### Pull requests
+### Pull Requests
 
-The next step is to create a pull request (request to review your code and merge it in the master on GitHub), and once it is accepted you can delete your ``my-feature`` branch. 
+The next step is to create a pull request (request to review your code and merge it in the master on GitHub), and once it is accepted by the team you can delete your ``my-feature`` branch. 
 
+The following text is from [https://guides.github.com/introduction/flow/](https://guides.github.com/introduction/flow/).
+
+Open a Pull Request
+
+Pull Requests initiate discussion about your commits. Because they're tightly integrated with the underlying Git repository, anyone can see exactly what changes would be merged if they accept your request.
+
+You can open a Pull Request at any point during the development process: when you have little or no code but want to share some screenshots or general ideas, when you're stuck and need help or advice, or when you're ready for someone to review your work. By using GitHub's @mention system in your Pull Request message, you can ask for feedback from specific people or teams, whether they're down the hall or ten time zones away.
 WORK IN PROGRESS
 https://help.github.com/articles/about-pull-requests/
 https://git-scm.com/docs/git-request-pull
