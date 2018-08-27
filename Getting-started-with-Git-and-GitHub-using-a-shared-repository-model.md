@@ -164,7 +164,7 @@ Everything is explained here: [https://guides.github.com/activities/hello-world/
 * Step 8: Once everyone agrees that it's time to merge, click the green **Merge pull request** button to merge the changes into master. If this button is red, and says something like *This pull request cannot be automatically merged.*, which means that this pull request was updated in the meantime. See below for what to do in this situation.
 * Step 9: Click **Confirm merge**
 * Step 10: Go ahead and delete the ``my-feature`` branch on GitHub, since its changes have been incorporated, with the **Delete branch** button in the purple box.
-* Step 11: Next delete the branch locally using ``git branch -d my-feature`` or ``git branch --delete my-feature``
+* Step 11: Next, checkout another branch (e.g., ``git checkout master``) delete the branch locally using ``git branch -d my-feature`` or ``git branch --delete my-feature``
 
 In step 8, you might have gotten *This pull request cannot be automatically merged.*. It means that this pull request was updated in the meantime. You can fix this by merging the origin's master branch into the feature branch. Take the following steps:
 
