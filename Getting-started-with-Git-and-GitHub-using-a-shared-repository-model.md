@@ -1,3 +1,7 @@
+###Create a free account on GitHub
+
+[https://github.com/join?source=header](https://github.com/join?source=header)
+
 ### Installing and setting up Git
 
 Download Git:
