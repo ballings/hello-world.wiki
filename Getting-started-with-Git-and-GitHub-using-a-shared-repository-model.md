@@ -17,8 +17,17 @@ These configuration are stored in multiple documents: one at the user level and 
 Configure your Git installation at the user level:
 
 ```
-git config --global user.name 'Michel Ballings'
-git config --global user.email 'michel.ballings@gmail.com'
+# See the file:
+cd ~
+cat .gitconfig
+
+# add your GitHub user and email
+git config --global user.name 'Firtname Lastname'
+git config --global user.email 'you@you.com'
+
+# add color:
+git config --global color.ui true
+
 ```
 
 See your repo config file:
