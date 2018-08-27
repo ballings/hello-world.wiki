@@ -150,6 +150,7 @@ Now that your changes have been discussed and you have verified that they do not
 
 Once merged, Pull Requests preserve a record of the historical changes to your code. Because they're searchable, they let anyone go back in time to understand why and how a decision was made.
 
+Let's now create a pull request:
 First, on GitHub change your repository to my-feature:
 
 ![https://github.com/ballings/hello-world/blob/master/Screenshot%202018-08-27%2009.17.25.png](https://github.com/ballings/hello-world/blob/master/Screenshot%202018-08-27%2009.17.25.png)
