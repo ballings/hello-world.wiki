@@ -1,22 +1,29 @@
-### Create a free account on GitHub
+###GitHub:
 
-[https://github.com/join?source=header](https://github.com/join?source=header)
+Create a free user account on GitHub
 
 ### Installing and setting up Git
 
-Download Git:
+Download and install Git:
 [https://git-scm.com/download/](https://git-scm.com/download/)
 
-Configure your Git installation:
+See all your configurations:
+```
+git config --list
+```
+
+These configuration are stored in multiple documents: one at the user level and one at the repository level.
+
+Configure your Git installation at the user level:
 
 ```
-#display hidden .gitconfig file in your home directory:
-cd ~
-cat .gitconfig
+git config --global user.name 'Michel Ballings'
+git config --global user.email 'michel.ballings@gmail.com'
+```
 
-#Add information about yourself (your GitHub username and email):
-git config --global user.name 'Firstname Lastname'
-git config --global user.email 'you@you.com'
+See your repo config file:
+```
+cat /Users/mballin2/documents/hello-world/.git/config
 ```
 
 ### Creating a repo on GitHub and high-level overview of the workflow
