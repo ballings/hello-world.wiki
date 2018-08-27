@@ -157,13 +157,13 @@ Everything is explained here: [https://guides.github.com/activities/hello-world/
 * Step 1. Go to the **Pull requests** tab
 * Step 2. In **Example Comparisons** select the ``my-feature`` branch you made to compare with master
 * Step 3. Look over your changes in the diffs on the Compare page, make sure they’re what you want to submit.
-* Step 4. When you’re satisfied that these are the changes you want to submit, click the big green *Create Pull Request* button.
+* Step 4. When you’re satisfied that these are the changes you want to submit, click the big green **Create Pull Request** button.
 * Step 5. Give your pull request a title and write a brief description of your changes.
 * Step 6. When you’re done with your message, click **Create pull request**
 * Step 7: Wait for team members to review and comment. 
 * Step 8: Once everyone agrees that it's time to merge, click the green **Merge pull request** button to merge the changes into master
 * Step 9: Click **Confirm merge**
-* Step 10: Go ahead and delete the ``my-feature`` branch on GitHub, since its changes have been incorporated, with the *Delete branch* button in the purple box.
+* Step 10: Go ahead and delete the ``my-feature`` branch on GitHub, since its changes have been incorporated, with the **Delete branch** button in the purple box.
 
 At this point, you would go to your terminal and ``fetch`` and ``merge``; your local ``my-feature`` branch will be deleted.
 
