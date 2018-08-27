@@ -109,8 +109,8 @@ git fetch origin
 # see all the branches
 git branch --all
 
-# see the differences between the fetched branch and our local copy
-git diff origin/my-feature my-feature
+# see the differences between our local copy and the fetched branch
+git diff my-feature origin/my-feature
 
 # of all the branches that we just fetched, merge the branch that we are interested in with our local copy of that branch
 git merge origin/my-feature my-feature
