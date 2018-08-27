@@ -30,7 +30,7 @@ cat .gitconfig
 
 ```
 
-See your repo config file:
+See your repo config file (after creating it):
 ```
 cat /Users/mballin2/documents/hello-world/.git/config
 ```
