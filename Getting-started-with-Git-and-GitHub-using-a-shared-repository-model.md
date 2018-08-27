@@ -37,6 +37,8 @@ cat /Users/mballin2/documents/hello-world/.git/config
 
 ### Creating a repo on GitHub and high-level overview of the workflow
 
+When you want to work on something, make a new branch for your feature (called a topic branch). Once you've implemented your thing, commit it to that local branch. Then, push that branch to the GitHub remote and make a pull request.
+
 [Excellent overview of the workflow](https://guides.github.com/introduction/flow/)
 
 [Hello world - example of the workflow using point and click on GitHub](https://guides.github.com/activities/hello-world/)
