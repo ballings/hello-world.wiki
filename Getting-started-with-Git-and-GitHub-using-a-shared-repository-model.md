@@ -12,7 +12,7 @@ See all your configurations:
 git config --list
 ```
 
-These configuration are stored in multiple documents: one at the user level and one at the repository level.
+These configurations are stored in multiple documents: one at the user level and one at the repository level.
 
 Configure your Git installation at the user level:
 
