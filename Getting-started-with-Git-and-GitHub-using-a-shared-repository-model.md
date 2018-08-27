@@ -150,7 +150,7 @@ Now that your changes have been discussed and you have verified that they do not
 
 Once merged, Pull Requests preserve a record of the historical changes to your code. Because they're searchable, they let anyone go back in time to understand why and how a decision was made.
 
-![](hello-world/Screenshot 2018-08-27 09.17.25.png     )
+![hello-world/Screenshot 2018-08-27 09.17.25.png](hello-world/Screenshot 2018-08-27 09.17.25.png)
 
 WORK IN PROGRESS
 https://help.github.com/articles/about-pull-requests/
