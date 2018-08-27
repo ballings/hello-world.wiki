@@ -190,7 +190,7 @@ git commit -m "explain what you fixed"
 # Push
 git push origin my-feature
 
-#Then get your review to look at it again
+#Then get your reviewer to look at it again
 
 ```
 
