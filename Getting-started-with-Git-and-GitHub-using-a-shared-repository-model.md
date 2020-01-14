@@ -199,3 +199,4 @@ git push origin my-feature
 * always fetch before you work, every morning
 * fetch before you push
 * fetch often
+* Why are changes in one branch visible in another? Git becomes much easier to use when you realize that a branch is a pointer to a commit. If a change is not committed it does not belong to any branch.
