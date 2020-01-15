@@ -42,14 +42,10 @@ Next fill out the form as follows (note the typo in the repo name).
 
 ![](https://github.com/ballings/hello-world/blob/master/new_repo_screen.png)
 
-[Excellent overview of the workflow](https://guides.github.com/introduction/flow/)
-
-[Hello world - example of the workflow using point and click on GitHub](https://guides.github.com/activities/hello-world/)
-
-
-
 
 ### Hello world - example of the workflow using Git:
+
+[Excellent overview of the workflow](https://guides.github.com/introduction/flow/)
 
 When cloning a repository - be careful. **Never commit to master directly.** When you want to work on something, make a new branch for your feature (called a topic branch). Once you've implemented your thing, commit it to that local branch. Then, push that branch to the GitHub remote and make a pull request.
 
