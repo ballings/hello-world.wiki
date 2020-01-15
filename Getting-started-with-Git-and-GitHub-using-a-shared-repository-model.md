@@ -69,6 +69,8 @@ See your repo config file (after creating it):
 cat /Users/mballin2/documents/hello-world/.git/config
 ```
 
+![](https://github.com/ballings/hello-world/blob/master/workflow.png)
+
 To create a new branch, make changes and push them to GitHub, go to your terminal and do the following:
 
 ```
