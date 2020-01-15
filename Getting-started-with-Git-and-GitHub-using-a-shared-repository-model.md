@@ -69,6 +69,10 @@ See your repo config file (after creating it):
 cat /Users/mballin2/documents/hello-world/.git/config
 ```
 
+Once the repo is cloned the following diagram outlines the workflow. Step 1 would be useless if you execute it immediately after cloning, because we just received most up to date information with the clone. Step 1 gets the latest information from the remote (on GitHub) master branch (actually all remote branches, but ignore that for now) with the fetch command, and merges that information with the local (on your computer) master branch with the merge command. In step 2 we create a feature branch (aka topic branch). We want a name for this branch that is representative of what we are working on. If the branch already exists than we can merge the master into the feature branch. We want to keep a trail of our changes (so we can revert to previous versions - version control) and therefore we need to commit theses changes with commit messages to the feature branch. Once we are done we go to step 3 in which we push our branch to GitHub (aka origin, or remote). Once our feature branch is on GitHub and we do not expect to update anymore, we want to merge it into the master in step 4. This is called a pull request. This means that we request the owner of the repo (which can be yourself) to pull (other word for merge) into the master.
+
+This workflow holds if other people who are working with you in this repo agree not to commit to the feature_x branch. A smart move to avoid unintended commits to this branch is to add your name in the branch, e.g., feature_x_john.
+
 ![](https://github.com/ballings/hello-world/blob/master/workflow.png)
 
 To create a new branch, make changes and push them to GitHub, go to your terminal and do the following:
