@@ -45,7 +45,7 @@ Next fill out the form as follows (note the typo in the repo name).
 
 ###  High-level overview of the workflow
 
-Before starting this part, make sure your made a repo on GitHub, called hello-world, and make sure to have a README.md file.
+Before starting this part, make sure you have created the hello-world repo on GitHub, and make sure to have a README.md file.
 
 First time getting all the documents from GitHub (cloning):
 
