@@ -75,7 +75,7 @@ This workflow holds if other people who are working with you in this repo agree 
 
 ![](https://github.com/ballings/hello-world/blob/master/workflow.png)
 
-**Step 2 and 3: ** To create a new branch, make changes and push them to GitHub, go to your terminal and do the following:
+**Step 2 and 3:** To **create** a new branch, make changes and push them to GitHub, go to your terminal and do the following:
 
 ```
 # change into the `hello-world` directory
