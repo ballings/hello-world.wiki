@@ -69,7 +69,7 @@ See your repo config file (after creating it):
 cat /Users/mballin2/documents/hello-world/.git/config
 ```
 
-Once the repo is cloned the following diagram outlines the workflow. Step 1 would be useless if you execute it immediately after cloning, because we just received most up to date information with the clone. Step 1 gets the latest information from the remote (on GitHub) master branch (actually all remote branches, but ignore that for now) with the fetch command, and merges that information with the local (on your computer) master branch with the merge command. In step 2 we create a feature branch (aka topic branch). We want a name for this branch that is representative of what we are working on. If the branch already exists than we can merge the master into the feature branch. We want to keep a trail of our changes (so we can revert to previous versions - version control) and therefore we need to commit theses changes with commit messages to the feature branch. Once we are done we go to step 3 in which we push our branch to GitHub (aka origin, or remote). Once our feature branch is on GitHub and we do not expect to update anymore, we want to merge it into the master in step 4. This is called a pull request. This means that we request the owner of the repo (which can be yourself) to pull (other word for merge) into the master.
+Once the repo is cloned the following diagram outlines the workflow. Step 1 would be useless if you execute it immediately after cloning, because we just received the most up to date information in the cloning process. Step 1 gets the latest information from the remote (on GitHub) master branch (actually all remote branches, but ignore that for now) with the fetch command, and merges that information with the local (on your computer) master branch with the merge command. In step 2 we create a feature branch (aka topic branch). We want a name for this branch that is representative of what we are working on. If the branch already exists then we can merge the master into the feature branch. We want to keep a trail of our changes (so we can revert to previous versions - version control) and therefore we need to commit theses changes with commit messages to the feature branch. Once we are done we go to step 3 in which we push our branch to GitHub (aka origin, or remote). Once our feature branch is on GitHub and we do not expect to update it anymore, we want to merge it into the master in step 4. This is called a pull request. This means that we request the owner of the repo (which can be yourself) to pull (other word for merge) into the master.
 
 This workflow holds if other people who are working with you in this repo agree not to commit to the feature_x branch. A smart move to avoid unintended commits to this branch is to add your name in the branch, e.g., feature_x_john.
 
@@ -107,7 +107,7 @@ git status
 # push changes in my-feature to github
 git push https://github.com/ballings/hello-world.git my-feature
 
-# a shorter and way of doing this push to github is
+# a shorter way of doing this push to github is
 git push origin my-feature
 
 # We can do that because the git clone command has done two things:
@@ -118,7 +118,7 @@ git remote --verbose
 
 ```
 
-Next you run off doing some groceries and want to start working again. In the meantime one of your collaboraters has worked on the README.md in the my-feature branch and you want to make sure you first get the most recent version. Simulate this by going to your GibHub account and changing something in the README.md. Then, this is what you would do in terminal:
+Next you run off doing some groceries and want to start working again. In the meantime one of your collaboraters has worked on the README.md and merged it into the master branch and you want to make sure you first get the most recent version. Simulate this by going to your GibHub account and changing something in the README.md while in the master branch. Then, this is what you would do in terminal:
 
 ```
 # fetch all branches of the origin
@@ -128,18 +128,19 @@ git fetch origin
 git branch --all
 
 # see the differences between our local copy and the fetched branch
-git diff my-feature origin/my-feature
+git diff my-feature origin/master
 
-# of all the branches that we just fetched, merge the branch that we are interested in with our local copy of that branch
-git merge origin/my-feature my-feature
+# merge the remote master branch with our local master branch
+git merge origin/master master
+
+# merge the master branch with with our feature branch
+git merge master my-feature
 
 #see the commit messages:
 git log --oneline my-feature
 
 ```
-You can then checkout 'my-feature' and start making edits. Suppose you are then ready to push to GitHub (i.e., origin) and and suppose your collaborator was working on the same file at the same time and has pushed in the meantime. You will then get a message saying you cannot push. In that case, fetch and merge again and then push. 
 
-Note: instead of `git fetch` and then `git merge`, you can use the shortcut `git pull`. You may then have to set upstream information. More information: [What does '--set-upstream' do?](https://stackoverflow.com/questions/18031946/what-does-set-upstream-do) and [Why do I need to do `--set-upstream` all the time?](https://stackoverflow.com/questions/6089294/why-do-i-need-to-do-set-upstream-all-the-time). Don't be bothered with this is you are fine with sticking to the `git fetch` and `git merge` combo as provided above. In general there are many shortcuts, but unless you are an experienced git user I recommend to steer away from them.
 
 ### Pull Requests
 
