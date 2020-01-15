@@ -49,6 +49,10 @@ Before starting this part, make sure you have created the hello-world repo on Gi
 
 First time getting all the documents from GitHub (cloning):
 
+The first thing we need to do is to get the repository URL as follows:
+
+![](https://github.com/ballings/hello-world/blob/master/clone.png)
+
 ```
 # go to the folder on your computer where you want to store the repo (e.g., document folder)
 cd documents
