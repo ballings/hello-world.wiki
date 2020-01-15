@@ -75,7 +75,7 @@ This workflow holds if other people who are working with you in this repo agree 
 
 ![](https://github.com/ballings/hello-world/blob/master/workflow.png)
 
-To create a new branch, make changes and push them to GitHub, go to your terminal and do the following:
+**Step 2 and 3: ** To create a new branch, make changes and push them to GitHub, go to your terminal and do the following:
 
 ```
 # change into the `hello-world` directory
@@ -118,7 +118,7 @@ git remote --verbose
 
 ```
 
-Next you run off doing some groceries and want to start working again. In the meantime one of your collaboraters has worked on the README.md and merged it into the master branch and you want to make sure you first get the most recent version. Simulate this by going to your GibHub account and changing something in the README.md while in the master branch. Then, this is what you would do in terminal:
+**Step 1: ** Next you run off doing some groceries and want to start working again. In the meantime one of your collaborators has added files to master and worked on the README.md and merged it into the master branch and you want to make sure you first get the most recent version. Simulate this by going to your GibHub account and changing something in the README.md while in the master branch. Then, this is what you would do in terminal:
 
 ```
 # fetch all branches of the origin
@@ -141,7 +141,7 @@ git log --oneline my-feature
 
 ```
 
-
+**Step 4: **
 ### Pull Requests
 
 The next step is to create a pull request (request to review your code and merge it in the master on GitHub), and once it is accepted by the team you can delete your ``my-feature`` branch. 
