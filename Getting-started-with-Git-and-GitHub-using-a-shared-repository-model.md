@@ -30,7 +30,7 @@ cat .gitconfig
 
 ```
 
-### Creating a repo on GitHub and high-level overview of the workflow
+### Creating a repo on GitHub
 
 In this document we will create a new GitHub repository called hello-world. 
 
@@ -43,13 +43,7 @@ Next fill out the form as follows (note the typo in the repo name).
 ![](https://github.com/ballings/hello-world/blob/master/new_repo_screen.png)
 
 
-### Hello world - example of the workflow using Git:
-
-[Excellent overview of the workflow](https://guides.github.com/introduction/flow/)
-
-When cloning a repository - be careful. **Never commit to master directly.** When you want to work on something, make a new branch for your feature (called a topic branch). Once you've implemented your thing, commit it to that local branch. Then, push that branch to the GitHub remote and make a pull request.
-
-[Git handbook](https://guides.github.com/introduction/git-handbook/)
+###  High-level overview of the workflow
 
 Before starting this part, make sure your made a repo on GitHub, called hello-world, and make sure to have a README.md file.
 
