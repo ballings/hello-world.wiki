@@ -84,6 +84,9 @@ This workflow holds if other people who are working with you in this repo agree 
 Then, to download the latest data to your computer, this is what you would do in terminal:
 
 ```
+# Change directory to the repo
+cd hello-world
+
 # fetch all branches of the origin
 git fetch origin
 
