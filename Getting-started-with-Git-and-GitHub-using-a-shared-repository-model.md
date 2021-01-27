@@ -75,6 +75,31 @@ This workflow holds if other people who are working with you in this repo agree 
 
 ![](https://github.com/ballings/hello-world/blob/master/workflow.png)
 
+
+**Step 1**: Suppose you have cloned the repo a while ago, and others have made changes to the repo. You can simulate this by going to, for example, the readme file on GitHub and manually adding some text. Then, to get the latest data, this is what you would do in terminal:
+
+```
+# fetch all branches of the origin
+git fetch origin
+
+# see all the branches
+git branch --all
+
+# see the differences between our local copy and the fetched branch
+git diff my-feature origin/master
+
+# merge the remote master branch with our local master branch
+git merge origin/master master
+
+# merge the master branch with with our feature branch
+git merge master my-feature
+
+#see the commit messages:
+git log --oneline my-feature
+
+```
+
+
 **Step 2 and 3:** To create a new branch, make changes and push them to GitHub, go to your terminal and do the following:
 
 ```
@@ -118,28 +143,7 @@ git remote --verbose
 
 ```
 
-**Step 1**: Next you run off doing some groceries and want to start working again. In the meantime one of your collaborators has added files to master and worked on the README.md and merged it into the master branch and you want to make sure you first get the most recent version. Simulate this by going to your GibHub account and changing something in the README.md while in the master branch. Then, this is what you would do in terminal:
 
-```
-# fetch all branches of the origin
-git fetch origin
-
-# see all the branches
-git branch --all
-
-# see the differences between our local copy and the fetched branch
-git diff my-feature origin/master
-
-# merge the remote master branch with our local master branch
-git merge origin/master master
-
-# merge the master branch with with our feature branch
-git merge master my-feature
-
-#see the commit messages:
-git log --oneline my-feature
-
-```
 
 **Step 4**:
 ### Pull Requests
