@@ -76,7 +76,12 @@ This workflow holds if other people who are working with you in this repo agree 
 ![](https://github.com/ballings/hello-world/blob/master/workflow.png)
 
 
-**Step 1**: Suppose you have cloned the repo a while ago, and others have made changes to the repo. You can simulate this by going to, for example, the readme file on GitHub and manually adding some text. Then, to get the latest data, this is what you would do in terminal:
+**Step 1**: Suppose you have cloned the repo a while ago, and others have made changes to the repo. You can simulate this by going to, for example, the readme file on GitHub and manually adding some text (for example, write 'Somebody else made this change.') 
+
+![](https://github.com/ballings/hello-world/blob/master/manually_changing_readme.png)
+
+
+Then, to get the latest data, this is what you would do in terminal:
 
 ```
 # fetch all branches of the origin
