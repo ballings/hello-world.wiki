@@ -81,7 +81,7 @@ This workflow holds if other people who are working with you in this repo agree 
 ![](https://github.com/ballings/hello-world/blob/master/manually_changing_readme.png)
 
 
-Then, to get the latest data, this is what you would do in terminal:
+Then, to get download the latest data to your computer, this is what you would do in terminal:
 
 ```
 # fetch all branches of the origin
