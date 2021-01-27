@@ -91,16 +91,13 @@ git fetch origin
 git branch --all
 
 # see the differences between our local copy and the fetched branch
-git diff my-feature origin/master
+git diff master origin/master
 
 # merge the remote master branch with our local master branch
 git merge origin/master master
 
-# merge the master branch with with our feature branch
-git merge master my-feature
-
 #see the commit messages:
-git log --oneline my-feature
+git log --oneline master
 
 ```
 
