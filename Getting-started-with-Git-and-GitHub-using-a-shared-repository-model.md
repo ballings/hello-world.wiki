@@ -225,3 +225,4 @@ git push origin my-feature
 * fetch often
 * Why are changes in one branch visible in another? Git becomes much easier to use when you realize that a branch is a pointer to a commit. If a change is not committed it does not belong to any branch.
 * Using tokens to access GitHub: [https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token)
+* Git prompt: [https://thucnc.medium.com/how-to-show-current-git-branch-with-colors-in-bash-prompt-380d05a24745](https://thucnc.medium.com/how-to-show-current-git-branch-with-colors-in-bash-prompt-380d05a24745)
