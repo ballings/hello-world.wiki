@@ -1,3 +1,5 @@
+Note: Git and GitHub have recently change the term master to main.
+
 ### GitHub:
 
 Create a free user account on GitHub:[https://github.com/](https://github.com/)
