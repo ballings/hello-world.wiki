@@ -6,7 +6,12 @@ Create a free user account on GitHub:[https://github.com/](https://github.com/)
 
 ### Installing and setting up Git
 
-Download and install Git:
+Check if git is already installed on your system:
+See all your configurations:
+```
+git config --list
+```
+If not, download and install Git:
 [https://git-scm.com/download/](https://git-scm.com/download/)
 
 See all your configurations:
