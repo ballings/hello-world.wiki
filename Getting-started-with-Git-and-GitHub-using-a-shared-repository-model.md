@@ -36,6 +36,21 @@ cat .gitconfig
 
 ```
 
+In 2020-2021 GitHub has switched to personal access tokens (PATs) for authentication from git. Previously one could simply enter one's GitHub account handle and password when pushing to GitHub, but that does not work anymore. Instead of a password, users now have to use a PAT. A PAT can be obtained as explained [here](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token). Since we don't want to enter the PAT every time when we access GitHub we want to store the PAT on our disk so that authentication happens automatically. The process is described in detail [here](https://git-scm.com/book/en/v2/Git-Tools-Credential-Storage) and the command that we need to run is the following: 
+```
+git config --global credential.helper 'store --file ~/.my-credentials'
+```
+We can then again check the config file. We will see a new section entitled 'credential':
+```
+cat ~/.gitconfig
+```
+
+The next time when we push to GitHub we will be asked to type our account handle and PAT. From then on the account handle and PAT will be stored in the credentials file. We can see the contents of the file as follows:
+```
+cat ~/.my-credentials
+```
+Note that this is stored as plain text (not encrypted). There are ways to encrypt this using an external program, but this is out of the scope of this class.
+
 ### Creating a repo on GitHub
 
 In this document we will create a new GitHub repository called hello-world. 
@@ -230,5 +245,4 @@ git push origin my-feature
 * fetch before you push
 * fetch often
 * Why are changes in one branch visible in another? Git becomes much easier to use when you realize that a branch is a pointer to a commit. If a change is not committed it does not belong to any branch.
-* Using tokens to access GitHub: [https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token](https://docs.github.com/en/github/authenticating-to-github/creating-a-personal-access-token)
 * Git prompt: [https://thucnc.medium.com/how-to-show-current-git-branch-with-colors-in-bash-prompt-380d05a24745](https://thucnc.medium.com/how-to-show-current-git-branch-with-colors-in-bash-prompt-380d05a24745)
