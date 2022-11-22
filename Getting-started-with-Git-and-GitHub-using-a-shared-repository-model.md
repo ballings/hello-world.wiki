@@ -26,6 +26,7 @@ Configure your Git installation at the user level:
 # add your GitHub user and email
 git config --global user.name 'Firstname Lastname'
 git config --global user.email 'you@you.com'
+git config --global core.editor nano
 
 # add color:
 git config --global color.ui true
