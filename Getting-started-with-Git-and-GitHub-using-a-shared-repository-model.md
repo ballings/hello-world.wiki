@@ -91,7 +91,7 @@ See your repo config file (after creating it):
 cat /Users/mballin2/documents/hello-world/.git/config
 ```
 
-Once the repo is cloned the following diagram outlines the workflow. Step 1 would be useless if you execute it immediately after cloning, because we just received the most up to date information in the cloning process. Step 1 gets the latest information from the remote (on GitHub) master branch (actually all remote branches, but ignore that for now) with the fetch command, and merges that information with the local (on your computer) master branch with the merge command. In step 2 we create a feature branch (aka topic branch). We want a name for this branch that is representative of what we are working on. If the branch already exists then we can merge the master into the feature branch. We want to keep a trail of our changes (so we can revert to previous versions - version control) and therefore we need to commit theses changes with commit messages to the feature branch. Once we are done we go to step 3 in which we push our branch to GitHub (aka origin, or remote). Once our feature branch is on GitHub and we do not expect to update it anymore, we want to merge it into the master in step 4. This is called a pull request. This means that we request the owner of the repo (which can be yourself) to pull (other word for merge) into the master.
+Once the repo is cloned the following diagram outlines the workflow. Step 1 would be useless if you execute it immediately after cloning, because we just received the most up to date information in the cloning process. Step 1 gets the latest information from the remote (on GitHub) main branch (actually all remote branches, but ignore that for now) with the fetch command, and merges that information with the local (on your computer) main branch with the merge command. In step 2 we create a feature branch (aka topic branch). We want a name for this branch that is representative of what we are working on. If the branch already exists then we can merge the main into the feature branch. We want to keep a trail of our changes (so we can revert to previous versions - version control) and therefore we need to commit theses changes with commit messages to the feature branch. Once we are done we go to step 3 in which we push our branch to GitHub (aka origin, or remote). Once our feature branch is on GitHub and we do not expect to update it anymore, we want to merge it into the main in step 4. This is called a pull request. This means that we request the owner of the repo (which can be yourself) to pull (other word for merge) into the main.
 
 This workflow holds if other people who are working with you in this repo agree not to commit to the feature_x branch. A smart move to avoid unintended commits to this branch is to add your name in the branch, e.g., feature_x_john.
 
@@ -118,7 +118,7 @@ git branch --all
 # see the differences between our local copy and the fetched branch
 git diff main origin/main
 
-# merge the remote master branch with our local master branch
+# merge the remote main branch with our local main branch
 git merge origin/main main
 
 #see the commit messages:
@@ -175,7 +175,7 @@ git remote --verbose
 **Step 4**:
 ### Pull Requests
 
-The next step is to create a pull request (request to review your code and merge it in the master on GitHub), and once it is accepted by the team you can delete your ``my-feature`` branch. 
+The next step is to create a pull request (request to review your code and merge it in the main on GitHub), and once it is accepted by the team you can delete your ``my-feature`` branch. 
 
 The following text is from [https://guides.github.com/introduction/flow/](https://guides.github.com/introduction/flow/).
 
@@ -192,7 +192,7 @@ Once a Pull Request has been opened, the person or team reviewing your changes m
 You can also continue to push to your branch in light of discussion and feedback about your commits. If someone comments that you forgot to do something or if there is a bug in the code, you can fix it in your branch and push up the change. GitHub will show your new commits and any additional feedback you may receive in the unified Pull Request view.
 
 Merge
-Now that your changes have been discussed and you have verified that they do not break anything, it is time to merge your code into the master branch.
+Now that your changes have been discussed and you have verified that they do not break anything, it is time to merge your code into the main branch.
 
 Once merged, Pull Requests preserve a record of the historical changes to your code. Because they're searchable, they let anyone go back in time to understand why and how a decision was made.
 
@@ -201,18 +201,18 @@ Let's now create a pull request:
 Everything is explained here: [https://guides.github.com/activities/hello-world/#pr](https://guides.github.com/activities/hello-world/#pr). I will summarize the steps here:
 
 * Step 1. Go to the **Pull requests** tab
-* Step 2. In **Example Comparisons** select the ``my-feature`` branch you made to compare with master
+* Step 2. In **Example Comparisons** select the ``my-feature`` branch you made to compare with main
 * Step 3. Look over your changes in the diffs on the Compare page, make sure they’re what you want to submit.
 * Step 4. When you’re satisfied that these are the changes you want to submit, click the big green **Create Pull Request** button.
 * Step 5. Give your pull request a title and write a brief description of your changes.
 * Step 6. When you’re done with your message, click **Create pull request**
 * Step 7: Wait for team members to review and comment. 
-* Step 8: Once everyone agrees that it's time to merge, click the green **Merge pull request** button to merge the changes into master. If this button is red, and says something like *This pull request cannot be automatically merged.*, which means that this pull request was updated in the meantime. See below for what to do in this situation.
+* Step 8: Once everyone agrees that it's time to merge, click the green **Merge pull request** button to merge the changes into main. If this button is red, and says something like *This pull request cannot be automatically merged.*, which means that this pull request was updated in the meantime. See below for what to do in this situation.
 * Step 9: Click **Confirm merge**
 * Step 10: Go ahead and delete the ``my-feature`` branch on GitHub, since its changes have been incorporated, with the **Delete branch** button in the purple box.
-* Step 11: Next, checkout another branch (e.g., ``git checkout master``) and delete the ``my-feature`` branch locally using ``git branch -d my-feature`` or ``git branch --delete my-feature``
+* Step 11: Next, checkout another branch (e.g., ``git checkout main``) and delete the ``my-feature`` branch locally using ``git branch -d my-feature`` or ``git branch --delete my-feature``
 
-In step 8, you might have gotten *This pull request cannot be automatically merged.*. It means that this pull request was updated in the meantime. You can fix this by merging the origin's master branch into the feature branch. Take the following steps:
+In step 8, you might have gotten *This pull request cannot be automatically merged.*. It means that this pull request was updated in the meantime. You can fix this by merging the origin's main branch into the feature branch. Take the following steps:
 
 ```
 #fetch
