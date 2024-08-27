@@ -116,13 +116,13 @@ git fetch origin
 git branch --all
 
 # see the differences between our local copy and the fetched branch
-git diff master origin/master
+git diff main origin/main
 
 # merge the remote master branch with our local master branch
-git merge origin/master master
+git merge origin/main main
 
 #see the commit messages:
-git log --oneline master
+git log --oneline main
 
 ```
 
@@ -222,7 +222,7 @@ git fetch origin
 git checkout my-feature
 
 # merge
-git merge origin/master
+git merge origin/main
 
 # You'll see something like this:
 # Auto-merging README.md
