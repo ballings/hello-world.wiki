@@ -1,4 +1,4 @@
-Note: Git and GitHub have recently changed the term master to main.
+### Note: Git and GitHub have recently changed the term master to main.
 
 ### GitHub:
 
